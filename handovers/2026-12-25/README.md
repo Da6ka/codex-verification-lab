@@ -4,7 +4,7 @@ This folder groups the incidents reported to the verification lab on December 25
 
 ## Reading guide
 
-The [verification controls handover](session-handoffs/2026-12-25-codex-verification-controls.md) and [AGENTS.md optimization handoff](session-handoffs/agents-md-optimization-handoff.md) contain the full session notes and next steps.
+The [verification controls handover](session-handoffs/2026-12-25-codex-verification-controls.md) and [AGENTS.md optimization handoff](session-handoffs/agents-md-optimization-handoff.md) contain the full session notes and next steps. The [Cloud synchronization handover](session-handoffs/2026-12-25-report-cloud-agents-sync.md) records the exporter constraints and proposed checks.
 
 Each entry records the scope of the evidence. A reported incident, a later correction and a simulated failure are different kinds of evidence. The last entry is a related risk study, not a confirmed production incident.
 

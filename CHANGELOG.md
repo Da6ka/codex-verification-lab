@@ -9,4 +9,5 @@
 * Archived public December reliability reports with source links and measurement limits.
 * Added six follow-up checks and open questions to the incident index.
 * Added the verification controls and AGENTS.md optimization session handovers.
+* Added the AGENTS.md Cloud synchronization handover and linked it from the incident index.
 * No rollout or working profile change is part of this snapshot.
