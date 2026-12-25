@@ -8,4 +8,5 @@
 * Added 14 incident handovers and a README index under `handovers/2026-12-25/`.
 * Archived public December reliability reports with source links and measurement limits.
 * Added six follow-up checks and open questions to the incident index.
+* Added the verification controls and AGENTS.md optimization session handovers.
 * No rollout or working profile change is part of this snapshot.
