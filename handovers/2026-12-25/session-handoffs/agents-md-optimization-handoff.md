@@ -51,6 +51,22 @@ Whether memory is sufficient remains open. SessionStart was discussed as a possi
 
 **Acceptance criterion for the Cloud export.** Before requesting approval, show the full generated Cloud instructions for the proposed edit. For every agreed condition intended for Cloud, point to the exact passage in that output that preserves it, including any exception or limit. Resolve any missing or changed condition and regenerate the output before requesting approval. Actual loading in a running Cloud session requires separate evidence.
 
+## Conversation-analyzer findings for the optimization session
+
+The analyzer reviewed all three handovers. Its conclusions refer to recorded runs. No new tests were run for this review.
+
+The Cloud export criterion above addresses an observed omission. All 17 selectors can match while an adjacent condition is dropped. Compare the candidate with the current source, inspect the full diff for unrelated edits, and locate each agreed Cloud condition in the generated text. [Cloud synchronization findings](https://github.com/Da6ka/codex-verification-lab/blob/cd72a7f/handovers/2026-12-25/session-handoffs/2026-12-25-report-cloud-agents-sync.md#L9-L29)
+
+| Where the check belongs | Finding and scope |
+| --- | --- |
+| Environment setup | Check the actual starting revision against the installer requirements before asking the user to transfer settings. Publication, a clean launch, skill discovery and fallback loading each need their own evidence. |
+| Writes, reports and calculations | A write adapter can compare the target, edit and version with a single-use approval. Tie each report claim to the object and test that support it. Before aggregation, reconcile the independent eligible population, nonresponders, duplicates, exclusions and all relevant pages. |
+| Interrupted saves and GitHub changes | A conditional write rejected a stale update to one test Google Doc. The local protocol already describes recovery after a partial Drive/Notion save. A CHANGELOG guard already covers two PR creation paths. |
+| Moving instructions into Cloud | Check referenced tools and guides in the target environment and review which material may leave the Mac. Observing a protocol read or memory delivery establishes access. Check the subsequent decision separately for application. |
+| First-answer evaluation | Preserve the first answer and inspect inputs for leaked hints. All three modes scored 8/10 in the paired pilot. The results do not justify adding a mandatory global reviewer or moving every operation-specific check into AGENTS.md. |
+
+[Recorded verification results](https://github.com/Da6ka/codex-verification-lab/blob/cd72a7f/handovers/2026-12-25/session-handoffs/2026-12-25-codex-verification-controls.md)
+
 ## Files/links
 
 - Global source: [AGENTS.md](~/.codex/AGENTS.md) ([Finder](~/.codex)).
