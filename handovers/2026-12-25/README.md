@@ -32,3 +32,5 @@ Each entry records the scope of the evidence. A reported incident, a later corre
 - 14 separates related checkpoint simulations and recovery decisions from incident reports.
 
 See the [earlier lab evidence](../../archive/README.md) and [paired comparison](../../comparison/README.md) for the shareable fixtures and results. The archive is a dated record, not an instruction to run a test, update a working environment or contact anyone.
+
+[External reports and December comparisons](external-reports/README.md) collect public sources separately from the local incident records.
