@@ -49,6 +49,8 @@ Whether memory is sufficient remains open. SessionStart was discussed as a possi
 3. Run the current selector against a test copy of the proposed AGENTS.md. Show the current Cloud evidence passage and the newly generated passage side by side. Inspect the exported text for Confirmed, Contradicted and Unconfirmed. Verify that inaccessible sources or only indirect support require Unconfirmed and an explanation of what evidence would close the gap. A match count alone cannot establish this. If anything is missing, identify where it was lost and propose the smallest correction. Perform this check in the receiving session before asking Dasha to approve the wording. Leave working settings and publication untouched. Separately report semantic coverage, selector compatibility and any live behavior actually observed. Provide net word and byte counts with the baseline hash. If a smaller draft loses a condition, repair it before presentation.
 4. The requested decision is approval of the wording. The current handoff calls for no rollout or repeat of the full experimental suite.
 
+**Acceptance criterion for the Cloud export.** Before requesting approval, show the full generated Cloud instructions for the proposed edit. For every agreed condition intended for Cloud, point to the exact passage in that output that preserves it, including any exception or limit. Resolve any missing or changed condition and regenerate the output before requesting approval. Actual loading in a running Cloud session requires separate evidence.
+
 ## Files/links
 
 - Global source: [AGENTS.md](~/.codex/AGENTS.md) ([Finder](~/.codex)).
