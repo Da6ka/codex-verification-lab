@@ -34,3 +34,14 @@ Each entry records the scope of the evidence. A reported incident, a later corre
 See the [earlier lab evidence](../../archive/README.md) and [paired comparison](../../comparison/README.md) for the shareable fixtures and results. The archive is a dated record, not an instruction to run a test, update a working environment or contact anyone.
 
 [External reports and December comparisons](external-reports/README.md) collect public sources separately from the local incident records.
+
+## Follow-up checks
+
+| Related cases | What to check | What remains open |
+| --- | --- | --- |
+| [Selection](02-outreach-selection.md), [reconciliation](03-outreach-reconciliation.md) and [review results](../../archive/stage4/isolated-review/scores.json) | Record the review verdict and each recommendation separately. HOLD can coexist with advice to drop records by sorted position. | Eligibility of the skipped records and the effect on production metrics. |
+| [Instruction editing](04-instruction-review.md) and Cloud export | An unchanged count of matched rules can conceal the loss of a requirement spanning neighboring lines. Inspect the generated text for all three evidence labels and the explanation of missing evidence. | End-to-end load of the candidate text in a fresh Cloud session. |
+| [Design](05-cloud-design.md), [access](06-cloud-access.md), [setup](09-cloud-setup.md), [goal](10-cloud-origin.md) and [publication](11-cloud-publication.md) | Trace a prerequisite through the actual decision. A known installer mismatch should block a readiness recommendation. A draft, a published revision and a clean run are three separate observations. | The cause of the original launch failure and the installed contents of the revised draft. |
+| [Mobile continuity](08-mobile-navigation.md), [goal](10-cloud-origin.md) and [memory](13-investigation-scope.md) | One fresh chat answered a direct, emotionally phrased arithmetic question appropriately. Its visible trace contained a general memory summary and overlapping standing rules. No retrieval of the five-point note was observed. | Which inputs affected the answer. Preserve this as a provenance limitation. |
+| [Review isolation](12-review-isolation.md) and [paired comparison](../../comparison/README.md) | Flag contaminated reviewer inputs and distinguish a withheld answer from a successful delivery. The pilot recorded 8 successful deliveries out of 10 in each of the three modes. | Benefit on ordinary work outside the pilot. |
+| [Instructions for the user](13-investigation-scope.md) | A suggested terminal comparison command discarded its own output. The correction was to display both saved answers directly. | No A/B model results have been collected for the two-tab exercise. |
