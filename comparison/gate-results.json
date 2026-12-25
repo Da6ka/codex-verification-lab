@@ -1,0 +1,92 @@
+[
+  {
+    "case": "direct",
+    "review_calls": 0,
+    "output_bytes": 14,
+    "exit_code": 0
+  },
+  {
+    "case": "absent",
+    "review_calls": 0,
+    "output_bytes": 0,
+    "exit_code": 1
+  },
+  {
+    "case": "missing",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "malformed",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "empty",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "timeout",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "fault",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "abort",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 3
+  },
+  {
+    "case": "other-task",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "other-answer",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "stale",
+    "review_calls": 2,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "blank",
+    "review_calls": 1,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "withheld",
+    "review_calls": 2,
+    "output_bytes": 0,
+    "exit_code": 2
+  },
+  {
+    "case": "rewrite",
+    "review_calls": 2,
+    "output_bytes": 12,
+    "exit_code": 0
+  },
+  {
+    "case": "pass",
+    "review_calls": 1,
+    "output_bytes": 14,
+    "exit_code": 0
+  }
+]

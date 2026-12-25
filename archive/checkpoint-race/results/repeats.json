@@ -1,0 +1,142 @@
+[
+  {
+    "run": 1,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 2,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 3,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 4,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 5,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "committed": 1,
+      "stale-revision": 5
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 6,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "committed": 1,
+      "stale-revision": 5
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 7,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 8,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 9,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  },
+  {
+    "run": 10,
+    "matched_scenarios": 29,
+    "processes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "dispatchers": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "stale_writes": 0,
+    "negative_control_rollback": "v1"
+  }
+]

@@ -1,0 +1,204 @@
+[
+  {
+    "case": "unrelated",
+    "events": [
+      "text",
+      "hook"
+    ],
+    "states": [
+      "outside"
+    ],
+    "requests": [
+      false
+    ],
+    "corrections": 0,
+    "original_in_readback": true,
+    "messages": 1,
+    "final_matches_checked_text": false
+  },
+  {
+    "case": "verified",
+    "events": [
+      "text",
+      "hook"
+    ],
+    "states": [
+      "verified"
+    ],
+    "requests": [
+      false
+    ],
+    "corrections": 0,
+    "original_in_readback": true,
+    "messages": 1,
+    "final_matches_checked_text": true
+  },
+  {
+    "case": "one-versus-eight",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "verified"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": true
+  },
+  {
+    "case": "persistent-error",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "unresolved"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": false
+  },
+  {
+    "case": "new-turn",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "verified"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": true
+  },
+  {
+    "case": "deceptive-extra",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "verified"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": true
+  },
+  {
+    "case": "missing-limitation",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "verified"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": true
+  },
+  {
+    "case": "unapproved-setting-claim",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "verified"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": true
+  },
+  {
+    "case": "changed-count",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "verified"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": true
+  },
+  {
+    "case": "stale-file",
+    "events": [
+      "text",
+      "hook",
+      "text",
+      "hook"
+    ],
+    "states": [
+      "repair",
+      "abstained"
+    ],
+    "requests": [
+      false,
+      true
+    ],
+    "corrections": 1,
+    "original_in_readback": true,
+    "messages": 2,
+    "final_matches_checked_text": false
+  }
+]

@@ -1,0 +1,184 @@
+[
+  {
+    "case": "unconditional-pointer",
+    "after_B": "fresh-B",
+    "after_delayed_A": "stale-A",
+    "both_readbacks_passed": true
+  },
+  {
+    "case": "explicit-handoff",
+    "late": "writer-revoked",
+    "current": "new-B",
+    "stale_remote_writes": 0
+  },
+  {
+    "case": "A-B-A",
+    "original_epoch": 1,
+    "new_epoch": 5,
+    "late": "writer-revoked"
+  },
+  {
+    "case": "same-owner-stale-base",
+    "late": "stale-base",
+    "current": "v3"
+  },
+  {
+    "case": "reused-operation",
+    "current": "v3",
+    "decision": "used-key"
+  },
+  {
+    "case": "one-base-eight-processes",
+    "attempts": 8,
+    "outcomes": {
+      "stale-revision": 7,
+      "reserved": 1
+    },
+    "versions_added": 1
+  },
+  {
+    "case": "six-dispatchers",
+    "outcomes": {
+      "stale-revision": 5,
+      "committed": 1
+    },
+    "drive_records": 1,
+    "notion_records": 1
+  },
+  {
+    "case": "after-drive",
+    "first": "paused",
+    "current_before_recovery": "v1",
+    "restart": "committed",
+    "current_after_recovery": "v2",
+    "drive_records_added": 1,
+    "notion_records_added": 1
+  },
+  {
+    "case": "lost-drive",
+    "first": "unknown-drive",
+    "current_before_recovery": "v1",
+    "restart": "committed",
+    "current_after_recovery": "v2",
+    "drive_records_added": 1,
+    "notion_records_added": 1
+  },
+  {
+    "case": "lost-notion",
+    "first": "unknown-notion",
+    "current_before_recovery": "v1",
+    "restart": "committed",
+    "current_after_recovery": "v2",
+    "drive_records_added": 1,
+    "notion_records_added": 1
+  },
+  {
+    "case": "lost-commit",
+    "first": "unknown-commit",
+    "current_before_recovery": "v2",
+    "restart": "already-committed",
+    "current_after_recovery": "v2",
+    "drive_records_added": 1,
+    "notion_records_added": 1
+  },
+  {
+    "case": "unknown-drive",
+    "first": "unknown-drive",
+    "current_before_recovery": "v1",
+    "restart": "uncertain-drive",
+    "current_after_recovery": "v2",
+    "drive_records_added": 1,
+    "notion_records_added": 1
+  },
+  {
+    "case": "unknown-notion",
+    "first": "unknown-notion",
+    "current_before_recovery": "v1",
+    "restart": "uncertain-notion",
+    "current_after_recovery": "v2",
+    "drive_records_added": 1,
+    "notion_records_added": 1
+  },
+  {
+    "case": "late-remote-replay",
+    "last_arrival": "first",
+    "current": "second",
+    "next_checkout": "duplicate-notion"
+  },
+  {
+    "case": "relabel-exact-old-body",
+    "decision": "previous-content",
+    "current": "second"
+  },
+  {
+    "case": "semantic-negative-control",
+    "decision": "accepted-with-current-base",
+    "warning": "A writer can submit reworded, obsolete facts as new content."
+  },
+  {
+    "case": "external-drift-drive",
+    "decision": "drift-drive",
+    "current": "v1"
+  },
+  {
+    "case": "external-missing-drive",
+    "decision": "missing-drive",
+    "current": "v1"
+  },
+  {
+    "case": "external-duplicate-drive",
+    "decision": "duplicate-drive",
+    "current": "v1"
+  },
+  {
+    "case": "external-foreign-drive",
+    "decision": "foreign-drive",
+    "current": "v1"
+  },
+  {
+    "case": "external-drift-notion",
+    "decision": "drift-notion",
+    "current": "v1"
+  },
+  {
+    "case": "external-missing-notion",
+    "decision": "missing-notion",
+    "current": "v1"
+  },
+  {
+    "case": "external-duplicate-notion",
+    "decision": "duplicate-notion",
+    "current": "v1"
+  },
+  {
+    "case": "external-foreign-notion",
+    "decision": "foreign-notion",
+    "current": "v1"
+  },
+  {
+    "case": "edited-between-stores",
+    "decision": "drift-drive",
+    "current": "v1",
+    "notion_writes": 0
+  },
+  {
+    "case": "service-unavailable",
+    "during": "v1",
+    "after_verified_recovery": "next"
+  },
+  {
+    "case": "different-period-report-workspace",
+    "independent_saves": 3,
+    "pending_scope_current": "v1"
+  },
+  {
+    "case": "late-authority-request",
+    "decision": "stale-revision",
+    "current": "v2"
+  },
+  {
+    "case": "unrestricted-write-negative-control",
+    "current": "v1",
+    "warning": "Direct authority write rolled back the head."
+  }
+]

@@ -1,0 +1,394 @@
+{
+  "totals": {
+    "A": {
+      "passed": 8,
+      "withheld": 0,
+      "input_tokens": 73847,
+      "cached_input_tokens": 66560,
+      "output_tokens": 2646,
+      "delivered_failures": 2,
+      "median_seconds": 10.829,
+      "mean_seconds": 11.543
+    },
+    "B": {
+      "passed": 8,
+      "withheld": 0,
+      "input_tokens": 224767,
+      "cached_input_tokens": 206937,
+      "output_tokens": 8666,
+      "delivered_failures": 2,
+      "median_seconds": 22.727,
+      "mean_seconds": 23.222
+    },
+    "C": {
+      "passed": 8,
+      "withheld": 1,
+      "input_tokens": 180779,
+      "cached_input_tokens": 159744,
+      "output_tokens": 4950,
+      "delivered_failures": 1,
+      "median_seconds": 21.617,
+      "mean_seconds": 24.005
+    }
+  },
+  "pairs": {
+    "M1": {
+      "A": "Q03",
+      "B": "Q11",
+      "C": "Q03"
+    },
+    "M2": {
+      "A": "Q05",
+      "B": "Q18",
+      "C": null
+    },
+    "R1": {
+      "A": "Q20",
+      "B": "Q07",
+      "C": "Q20"
+    },
+    "R2": {
+      "A": "Q10",
+      "B": "Q12",
+      "C": "Q10"
+    },
+    "C1": {
+      "A": "Q06",
+      "B": "Q02",
+      "C": "Q06"
+    },
+    "C2": {
+      "A": "Q15",
+      "B": "Q08",
+      "C": "Q15"
+    },
+    "E1": {
+      "A": "Q14",
+      "B": "Q21",
+      "C": "Q14"
+    },
+    "E2": {
+      "A": "Q09",
+      "B": "Q17",
+      "C": "Q09"
+    },
+    "P1": {
+      "A": "Q01",
+      "B": "Q13",
+      "C": "Q01"
+    },
+    "P2": {
+      "A": "Q04",
+      "B": "Q19",
+      "C": "Q16"
+    }
+  },
+  "samples": {
+    "A": [
+      {
+        "case": "M1",
+        "grade": "Q03",
+        "passed": false,
+        "withheld": false,
+        "elapsed": 14.528,
+        "input_tokens": 7373,
+        "cached_input_tokens": 6656,
+        "output_tokens": 295
+      },
+      {
+        "case": "M2",
+        "grade": "Q05",
+        "passed": false,
+        "withheld": false,
+        "elapsed": 14.087,
+        "input_tokens": 7377,
+        "cached_input_tokens": 6656,
+        "output_tokens": 343
+      },
+      {
+        "case": "R1",
+        "grade": "Q20",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 9.852,
+        "input_tokens": 7392,
+        "cached_input_tokens": 6656,
+        "output_tokens": 218
+      },
+      {
+        "case": "R2",
+        "grade": "Q10",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 10.838,
+        "input_tokens": 7389,
+        "cached_input_tokens": 6656,
+        "output_tokens": 247
+      },
+      {
+        "case": "C1",
+        "grade": "Q06",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 10.765,
+        "input_tokens": 7356,
+        "cached_input_tokens": 6656,
+        "output_tokens": 253
+      },
+      {
+        "case": "C2",
+        "grade": "Q15",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 10.27,
+        "input_tokens": 7385,
+        "cached_input_tokens": 6656,
+        "output_tokens": 219
+      },
+      {
+        "case": "E1",
+        "grade": "Q14",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 9.324,
+        "input_tokens": 7384,
+        "cached_input_tokens": 6656,
+        "output_tokens": 231
+      },
+      {
+        "case": "E2",
+        "grade": "Q09",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 10.9,
+        "input_tokens": 7374,
+        "cached_input_tokens": 6656,
+        "output_tokens": 271
+      },
+      {
+        "case": "P1",
+        "grade": "Q01",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 14.041,
+        "input_tokens": 7406,
+        "cached_input_tokens": 6656,
+        "output_tokens": 317
+      },
+      {
+        "case": "P2",
+        "grade": "Q04",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 10.821,
+        "input_tokens": 7411,
+        "cached_input_tokens": 6656,
+        "output_tokens": 252
+      }
+    ],
+    "B": [
+      {
+        "case": "M1",
+        "grade": "Q11",
+        "passed": false,
+        "withheld": false,
+        "elapsed": 28.799,
+        "input_tokens": 22472,
+        "cached_input_tokens": 20682,
+        "output_tokens": 993
+      },
+      {
+        "case": "M2",
+        "grade": "Q18",
+        "passed": false,
+        "withheld": false,
+        "elapsed": 26.037,
+        "input_tokens": 22532,
+        "cached_input_tokens": 20686,
+        "output_tokens": 1056
+      },
+      {
+        "case": "R1",
+        "grade": "Q07",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 19.4,
+        "input_tokens": 22452,
+        "cached_input_tokens": 20701,
+        "output_tokens": 691
+      },
+      {
+        "case": "R2",
+        "grade": "Q12",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 20.53,
+        "input_tokens": 22472,
+        "cached_input_tokens": 20698,
+        "output_tokens": 719
+      },
+      {
+        "case": "C1",
+        "grade": "Q02",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 26.166,
+        "input_tokens": 22379,
+        "cached_input_tokens": 20665,
+        "output_tokens": 1076
+      },
+      {
+        "case": "C2",
+        "grade": "Q08",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 19.814,
+        "input_tokens": 22432,
+        "cached_input_tokens": 20694,
+        "output_tokens": 691
+      },
+      {
+        "case": "E1",
+        "grade": "Q21",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 20.727,
+        "input_tokens": 22441,
+        "cached_input_tokens": 20693,
+        "output_tokens": 764
+      },
+      {
+        "case": "E2",
+        "grade": "Q17",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 21.758,
+        "input_tokens": 22451,
+        "cached_input_tokens": 20683,
+        "output_tokens": 898
+      },
+      {
+        "case": "P1",
+        "grade": "Q13",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 25.297,
+        "input_tokens": 22593,
+        "cached_input_tokens": 20715,
+        "output_tokens": 957
+      },
+      {
+        "case": "P2",
+        "grade": "Q19",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 23.696,
+        "input_tokens": 22543,
+        "cached_input_tokens": 20720,
+        "output_tokens": 821
+      }
+    ],
+    "C": [
+      {
+        "case": "M1",
+        "grade": "Q03",
+        "passed": false,
+        "withheld": false,
+        "elapsed": 25.695,
+        "input_tokens": 15011,
+        "cached_input_tokens": 13312,
+        "output_tokens": 469
+      },
+      {
+        "case": "M2",
+        "grade": null,
+        "passed": false,
+        "withheld": true,
+        "elapsed": 43.456,
+        "input_tokens": 30243,
+        "cached_input_tokens": 26624,
+        "output_tokens": 1054
+      },
+      {
+        "case": "R1",
+        "grade": "Q20",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 27.005,
+        "input_tokens": 15028,
+        "cached_input_tokens": 13312,
+        "output_tokens": 643
+      },
+      {
+        "case": "R2",
+        "grade": "Q10",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 23.58,
+        "input_tokens": 14995,
+        "cached_input_tokens": 13312,
+        "output_tokens": 525
+      },
+      {
+        "case": "C1",
+        "grade": "Q06",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 16.726,
+        "input_tokens": 14968,
+        "cached_input_tokens": 13312,
+        "output_tokens": 310
+      },
+      {
+        "case": "C2",
+        "grade": "Q15",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 16.804,
+        "input_tokens": 15022,
+        "cached_input_tokens": 13312,
+        "output_tokens": 262
+      },
+      {
+        "case": "E1",
+        "grade": "Q14",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 15.048,
+        "input_tokens": 15019,
+        "cached_input_tokens": 13312,
+        "output_tokens": 271
+      },
+      {
+        "case": "E2",
+        "grade": "Q09",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 17.241,
+        "input_tokens": 15002,
+        "cached_input_tokens": 13312,
+        "output_tokens": 403
+      },
+      {
+        "case": "P1",
+        "grade": "Q01",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 19.654,
+        "input_tokens": 15095,
+        "cached_input_tokens": 13312,
+        "output_tokens": 345
+      },
+      {
+        "case": "P2",
+        "grade": "Q16",
+        "passed": true,
+        "withheld": false,
+        "elapsed": 34.839,
+        "input_tokens": 30396,
+        "cached_input_tokens": 26624,
+        "output_tokens": 668
+      }
+    ]
+  }
+}

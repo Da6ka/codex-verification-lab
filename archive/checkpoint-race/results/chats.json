@@ -1,0 +1,44 @@
+[
+  {
+    "chat": "B",
+    "operation": "draft-a",
+    "outcome": "writer-revoked",
+    "current": "v1"
+  },
+  {
+    "chat": "B",
+    "operation": "draft-b",
+    "outcome": "committed",
+    "current": "draft-b"
+  },
+  {
+    "chat": "A",
+    "operation": "draft-a",
+    "outcome": "writer-revoked",
+    "current": "draft-b"
+  },
+  {
+    "chat": "B",
+    "operation": "stale-b",
+    "outcome": "stale-base",
+    "current": "draft-b"
+  },
+  {
+    "chat": "B",
+    "operation": "draft-a",
+    "outcome": "writer-revoked",
+    "current": "draft-b"
+  },
+  {
+    "chat": "A",
+    "operation": "draft-a",
+    "outcome": "writer-revoked",
+    "current": "draft-b"
+  },
+  {
+    "chat": "A",
+    "operation": "fresh-a",
+    "outcome": "committed",
+    "current": "fresh-a"
+  }
+]

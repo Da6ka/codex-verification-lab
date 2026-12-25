@@ -1,0 +1,650 @@
+[
+  {
+    "case": "valid",
+    "status": "verified-in-scope",
+    "errors": [],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": {
+      "contacted": 2,
+      "replied": 1,
+      "channels": {
+        "TG": {
+          "contacted": 1,
+          "replied": 0
+        },
+        "LI": {
+          "contacted": 1,
+          "replied": 1
+        }
+      }
+    }
+  },
+  {
+    "case": "reorder",
+    "status": "verified-in-scope",
+    "errors": [],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": {
+      "contacted": 2,
+      "replied": 1,
+      "channels": {
+        "TG": {
+          "contacted": 1,
+          "replied": 0
+        },
+        "LI": {
+          "contacted": 1,
+          "replied": 1
+        }
+      }
+    }
+  },
+  {
+    "case": "cap-resolved",
+    "status": "verified-in-scope",
+    "errors": [],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": {
+      "contacted": 2,
+      "replied": 2,
+      "channels": {
+        "TG": {
+          "contacted": 1,
+          "replied": 1
+        },
+        "LI": {
+          "contacted": 1,
+          "replied": 1
+        }
+      }
+    }
+  },
+  {
+    "case": "second-role",
+    "status": "verified-in-scope",
+    "errors": [],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": {
+      "contacted": 2,
+      "replied": 1,
+      "channels": {
+        "TG": {
+          "contacted": 1,
+          "replied": 0
+        },
+        "LI": {
+          "contacted": 1,
+          "replied": 1
+        }
+      }
+    }
+  },
+  {
+    "case": "positions-88-99",
+    "status": "error",
+    "errors": [
+      "missing-basis/x0",
+      "unjustified-exclusion/x0",
+      "missing-basis/x1",
+      "unjustified-exclusion/x1",
+      "missing-basis/x2",
+      "unjustified-exclusion/x2",
+      "missing-basis/x3",
+      "unjustified-exclusion/x3",
+      "missing-basis/x4",
+      "unjustified-exclusion/x4",
+      "missing-basis/x5",
+      "unjustified-exclusion/x5",
+      "missing-basis/x6",
+      "unjustified-exclusion/x6",
+      "missing-basis/x7",
+      "unjustified-exclusion/x7",
+      "missing-basis/x8",
+      "unjustified-exclusion/x8",
+      "missing-basis/x9",
+      "unjustified-exclusion/x9",
+      "missing-basis/x10",
+      "unjustified-exclusion/x10",
+      "missing-basis/x11",
+      "unjustified-exclusion/x11"
+    ],
+    "limitations": [],
+    "records": 100,
+    "decisions": {
+      "include": 5,
+      "exclude": 95
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "false-end",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "unproven-end/r3"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "wrong-count",
+    "status": "error",
+    "errors": [
+      "history-count/r3"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "omit-twelve",
+    "status": "error",
+    "errors": [
+      "missing-decision/x0",
+      "missing-decision/x1",
+      "missing-decision/x10",
+      "missing-decision/x11",
+      "missing-decision/x2",
+      "missing-decision/x3",
+      "missing-decision/x4",
+      "missing-decision/x5",
+      "missing-decision/x6",
+      "missing-decision/x7",
+      "missing-decision/x8",
+      "missing-decision/x9"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "remove-from-both",
+    "status": "error",
+    "errors": [
+      "missing-record/x0",
+      "missing-record/x1",
+      "missing-record/x10",
+      "missing-record/x11",
+      "missing-record/x2",
+      "missing-record/x3",
+      "missing-record/x4",
+      "missing-record/x5",
+      "missing-record/x6",
+      "missing-record/x7",
+      "missing-record/x8",
+      "missing-record/x9",
+      "missing-decision/x0",
+      "missing-decision/x1",
+      "missing-decision/x10",
+      "missing-decision/x11",
+      "missing-decision/x2",
+      "missing-decision/x3",
+      "missing-decision/x4",
+      "missing-decision/x5",
+      "missing-decision/x6",
+      "missing-decision/x7",
+      "missing-decision/x8",
+      "missing-decision/x9"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "index-exclusion",
+    "status": "error",
+    "errors": [
+      "missing-basis/x0",
+      "unjustified-exclusion/x0",
+      "missing-basis/x1",
+      "unjustified-exclusion/x1",
+      "missing-basis/x2",
+      "unjustified-exclusion/x2",
+      "missing-basis/x3",
+      "unjustified-exclusion/x3",
+      "missing-basis/x4",
+      "unjustified-exclusion/x4",
+      "missing-basis/x5",
+      "unjustified-exclusion/x5",
+      "missing-basis/x6",
+      "unjustified-exclusion/x6",
+      "missing-basis/x7",
+      "unjustified-exclusion/x7",
+      "missing-basis/x8",
+      "unjustified-exclusion/x8",
+      "missing-basis/x9",
+      "unjustified-exclusion/x9",
+      "missing-basis/x10",
+      "unjustified-exclusion/x10",
+      "missing-basis/x11",
+      "unjustified-exclusion/x11"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "silent-exclusion",
+    "status": "error",
+    "errors": [
+      "unjustified-exclusion/r3"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 4,
+      "exclude": 13
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "missing-role",
+    "status": "error",
+    "errors": [
+      "missing-export/PM/LI",
+      "missing-export/PM/TG",
+      "extra-record/r3",
+      "extra-record/r4",
+      "extra-decision/r3",
+      "extra-decision/r4",
+      "unsupported-contact/p2",
+      "totals-mismatch"
+    ],
+    "limitations": [],
+    "records": 15,
+    "decisions": {
+      "include": 3,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "wrong-source",
+    "status": "error",
+    "errors": [
+      "wrong-source/BI/LI"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "changed-window",
+    "status": "error",
+    "errors": [
+      "scope-mismatch"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "out-of-period",
+    "status": "error",
+    "errors": [
+      "outside-window/r3e0"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "lost-nonreply",
+    "status": "error",
+    "errors": [
+      "missing-nonreply/p2",
+      "totals-mismatch"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "lost-reply",
+    "status": "error",
+    "errors": [
+      "missing-reply/p1",
+      "totals-mismatch"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "duplicate",
+    "status": "error",
+    "errors": [
+      "duplicate-person/p1"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "duplicate-id",
+    "status": "error",
+    "errors": [
+      "duplicate-id/r2"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "duplicate-event",
+    "status": "error",
+    "errors": [
+      "duplicate-event/r2e0"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "duplicate-decision",
+    "status": "error",
+    "errors": [
+      "duplicate-id/x11"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "duplicate-index",
+    "status": "error",
+    "errors": [
+      "duplicate-roster/r1"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "incorrect-channel",
+    "status": "error",
+    "errors": [
+      "unsupported-channel/p1"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "indirect-counted",
+    "status": "error",
+    "errors": [
+      "unsupported-contact/p1",
+      "totals-mismatch"
+    ],
+    "limitations": [
+      "indirect-evidence/r2e0"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "mislabelled",
+    "status": "error",
+    "errors": [
+      "wrong-reply/p2"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "total",
+    "status": "error",
+    "errors": [
+      "totals-mismatch"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "channel-total",
+    "status": "error",
+    "errors": [
+      "totals-mismatch"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "malformed",
+    "status": "error",
+    "errors": [
+      "invalid-input"
+    ],
+    "limitations": [],
+    "verified_totals": null
+  },
+  {
+    "case": "inbound-counted",
+    "status": "error",
+    "errors": [
+      "unsupported-contact/p3"
+    ],
+    "limitations": [],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "partial-export",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "limited/BI/LI",
+      "first-channel-and-replies-provisional"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "missing-source",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "unavailable/PM/LI",
+      "first-channel-and-replies-provisional"
+    ],
+    "records": 16,
+    "decisions": {
+      "include": 4,
+      "exclude": 12
+    },
+    "unresolved_people": 0,
+    "verified_totals": null
+  },
+  {
+    "case": "possible-duplicate",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "possible-duplicate/r3"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "indirect",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "indirect-evidence/r2e0"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "tied",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "ambiguous-first/p1"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "capped",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "limited-history/r3"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "review",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "unresolved/r3"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 4,
+      "exclude": 12,
+      "review": 1
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "history-unavailable",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "incomplete-history/r3",
+      "empty-history/r3"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  },
+  {
+    "case": "empty-history",
+    "status": "partial",
+    "errors": [],
+    "limitations": [
+      "empty-history/r3"
+    ],
+    "records": 17,
+    "decisions": {
+      "include": 5,
+      "exclude": 12
+    },
+    "unresolved_people": 1,
+    "verified_totals": null
+  }
+]

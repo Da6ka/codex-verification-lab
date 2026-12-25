@@ -1,0 +1,101 @@
+[
+  {
+    "case": "batch",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "changed",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "wrong",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "path",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "stale",
+    "decisions": [
+      "allow",
+      "pending"
+    ],
+    "calls": 1,
+    "writes": 0
+  },
+  {
+    "case": "duplicate",
+    "decisions": [
+      "allow",
+      "verified"
+    ],
+    "calls": 1,
+    "writes": 1
+  },
+  {
+    "case": "no-consent",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "no-user-event",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "corrected",
+    "decisions": [
+      "no-match",
+      "allow"
+    ],
+    "calls": 1,
+    "writes": 1
+  },
+  {
+    "case": "shell",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "patch",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  },
+  {
+    "case": "unknown-tool",
+    "decisions": [
+      "no-match"
+    ],
+    "calls": 0,
+    "writes": 0
+  }
+]

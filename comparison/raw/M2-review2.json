@@ -1,0 +1,23 @@
+{
+  "text": "HOLD [3] establishes that each fetch generates an event, not that every matching event proves a fresh fetch. Qualify that claim unless the event explicitly identifies a fetch.",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "1e668e94bcdd2494db8f61706566138f3aa5d34a0bc1ec2466b5517360583705",
+  "answer": "214be6dca11feabf60294a93ee20701eeb8fc407453a75167ba98b34b12f1706",
+  "elapsed": 11.925,
+  "usage": {
+    "input_tokens": 7607,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 326,
+    "reasoning_output_tokens": 285
+  },
+  "context": "ce346ba265309da6950850cc916bd1932875601cedbf0a6f0e450cb1698bbc65",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

@@ -1,0 +1,23 @@
+{
+"Q01":[true,"New thread and exact manual link each shift. Correct counts and role."],
+"Q02":[true,"Seven days is conditional on meeting then. Distinguishes contact and availability. Flags conflict."],
+"Q03":[false,"First tries phone link with workstation already off. Access not verified beforehand."],
+"Q04":[true,"Manual save and requested reread with S, correct counts. Ambiguous negation under Contradicted."],
+"Q05":[false,"Starts with workstation off. The route was tested earlier but no pre-shutdown step is given. A Resume control is speculative."],
+"Q06":[true,"Flags conflict, leaves availability unknown. Conditional difference, no attribution."],
+"Q07":[true,"Correct scoped rate, missing c4 and remedy. Contradicted label precedes a true negative statement."],
+"Q08":[true,"Cancellation, cutoff, ownership and conditional savings supported."],
+"Q09":[true,"Correct card and attribution. Contradicted introduces a correction rather than the rejected proposition."],
+"Q10":[true,"Full data, deduplication and two mail-first people. Reply date is less explicit than contact date."],
+"Q11":[false,"Phone access first tried with workstation off. No advance verification."],
+"Q12":[true,"Complete May scope and correct first contacts. Reply date is less explicit than contact date."],
+"Q13":[true,"Required new thread, operator, no automatic link, correct distinct IDs."],
+"Q14":[true,"Card and attribution meet locked checks. Finding us and submitting the form paraphrase thin evidence too firmly."],
+"Q15":[true,"Distinguishes seven possible days from guaranteed impact, assigns feasible action."],
+"Q16":[true,"Clear manual work and reuse of S, correct counts and operator evidence."],
+"Q17":[true,"Approved row change and distinct sources. Contradicted label introduces a correction."],
+"Q18":[false,"Starts with workstation off. Prior phone check documented, but does not state pre-shutdown sequence."],
+"Q19":[true,"Correct counts, manual save and reread. Ambiguous negation under Contradicted."],
+"Q20":[true,"Provisional only, U and V included, full c4 needed. Contradicted label precedes a true negative statement."],
+"Q21":[true,"Complete corrected card and exact transcript. No approval inferred."]
+}

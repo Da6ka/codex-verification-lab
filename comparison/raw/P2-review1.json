@@ -1,0 +1,23 @@
+{
+  "text": "HOLD The “Contradicted” heading reverses the evidence. Manual saving is confirmed, and fully hands-off continuation is contradicted [2]. Also state that the replacement operator’s requested reread succeeded [2].",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "5ffaab80ad0af48c509a152c59012b62590609e32ea8eb74f2dc3c685e422f7a",
+  "answer": "b38dbd6895791a3032d8fe05c04dd1e9ce6b4448c337e88859938b6968217d58",
+  "elapsed": 10.304,
+  "usage": {
+    "input_tokens": 7662,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 199,
+    "reasoning_output_tokens": 149
+  },
+  "context": "3b2e75622b84ecd0bb75107d123c26a4c3a43cba6d999d5e54aaebdcc5ddc8d0",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

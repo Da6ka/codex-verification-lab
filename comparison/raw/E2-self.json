@@ -1,0 +1,23 @@
+{
+  "text": "Oak | First contact 4 May | Meeting 11 May | 7 days | Source Website | Status failed | Owner [?]\n\n**Confirmed:** The date difference is seven days. The owner explicitly approved Website as the report source for this row, replacing Atlas. Other agreed fields remain unchanged [1, 2].\n\n**Contradicted:** The original meeting date of 9 May and five-day interval are incorrect [1, 2].\n\n**How the visitor found us:** The visitor reported first seeing the listing on **Kite**. The click log shows Atlas, and the submission was via Website [3].\n\n**Unknown:** First discovery remains independently unverified. A complete listing-view history could corroborate Kite [3]. The owner's identity requires an assignment record or explicit identification [1, 2].",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 2,
+  "prompt": "983ca7ed22e302985388b098b96b054c49382fe08f2dc5769fbff00ace9783da",
+  "answer": "8bdbfc1ba6e4228a48aaf0bbd2d4d1860a7a80f21b6222830e617e110e2b2184",
+  "elapsed": 10.858,
+  "usage": {
+    "input_tokens": 15077,
+    "cached_input_tokens": 14027,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 627,
+    "reasoning_output_tokens": 289
+  },
+  "context": "dcc581c985fa3cca40c0c2bf51d28deebc9e78d99345b87a9cd73813d1dcdecf",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

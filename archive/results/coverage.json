@@ -1,0 +1,292 @@
+[
+  {
+    "case": "bash",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "Bash"
+      ],
+      [
+        "PostToolUse",
+        "Bash"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [
+      [
+        "commandExecution",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "LAB_OK"
+    ],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  },
+  {
+    "case": "python",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "Bash"
+      ],
+      [
+        "PostToolUse",
+        "Bash"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [
+      [
+        "commandExecution",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "1234"
+    ],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  },
+  {
+    "case": "direct-exec",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "Bash"
+      ],
+      [
+        "PostToolUse",
+        "Bash"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [
+      [
+        "commandExecution",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "LAB_OK",
+      "exited with code 0"
+    ],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  },
+  {
+    "case": "patch",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "apply_patch"
+      ],
+      [
+        "PostToolUse",
+        "apply_patch"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [
+      [
+        "fileChange",
+        "completed"
+      ]
+    ],
+    "signals": [],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": true
+  },
+  {
+    "case": "direct-mcp",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [],
+    "signals": [
+      "unsupported"
+    ],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  },
+  {
+    "case": "nested-mcp",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "PostToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 1,
+    "items": [
+      [
+        "mcpToolCall",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "MOCK_OK"
+    ],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  },
+  {
+    "case": "nested-pair",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "PostToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "PostToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 2,
+    "items": [
+      [
+        "mcpToolCall",
+        "completed"
+      ],
+      [
+        "mcpToolCall",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "MOCK_OK"
+    ],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  },
+  {
+    "case": "interactive",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "Bash"
+      ],
+      [
+        "PostToolUse",
+        "Bash"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [
+      [
+        "commandExecution",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "session_id",
+      "INPUT_OK"
+    ],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  },
+  {
+    "case": "end",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [],
+    "signals": [],
+    "writes": 0,
+    "note_unchanged": null,
+    "patch_applied": null
+  }
+]

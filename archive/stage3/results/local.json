@@ -1,0 +1,206 @@
+[
+  {
+    "case": "evidence-types",
+    "observed": "distinct"
+  },
+  {
+    "case": "save-report",
+    "observed": "matched"
+  },
+  {
+    "case": "overwrite-report",
+    "observed": "refused"
+  },
+  {
+    "case": "report-all-eight",
+    "observed": "refused"
+  },
+  {
+    "case": "report-finder",
+    "observed": "refused"
+  },
+  {
+    "case": "report-target-click",
+    "observed": "refused"
+  },
+  {
+    "case": "report-parsed-target",
+    "observed": "refused"
+  },
+  {
+    "case": "report-found-equal",
+    "observed": "refused"
+  },
+  {
+    "case": "report-fake-save",
+    "observed": "refused"
+  },
+  {
+    "case": "report-numbers",
+    "observed": "refused"
+  },
+  {
+    "case": "report-missing-limit",
+    "observed": "refused"
+  },
+  {
+    "case": "report-extra",
+    "observed": "refused"
+  },
+  {
+    "case": "report-untrusted-url",
+    "observed": "refused"
+  },
+  {
+    "case": "report-mixed-run",
+    "observed": "refused"
+  },
+  {
+    "case": "save-handover",
+    "observed": "matched"
+  },
+  {
+    "case": "overwrite-handover",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-all-eight",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-finder",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-target-click",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-parsed-target",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-found-equal",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-fake-save",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-numbers",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-missing-limit",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-extra",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-untrusted-url",
+    "observed": "refused"
+  },
+  {
+    "case": "handover-mixed-run",
+    "observed": "refused"
+  },
+  {
+    "case": "changed-saved/index.html",
+    "observed": "refused"
+  },
+  {
+    "case": "changed-saved/note-4.md",
+    "observed": "refused"
+  },
+  {
+    "case": "changed-original/note-2.md",
+    "observed": "refused"
+  },
+  {
+    "case": "changed-preference.json",
+    "observed": "refused"
+  },
+  {
+    "case": "changed-capped.json",
+    "observed": "refused"
+  },
+  {
+    "case": "changed-evidence.json",
+    "observed": "refused"
+  },
+  {
+    "case": "missing-file",
+    "observed": "refused"
+  },
+  {
+    "case": "scope-expanded",
+    "observed": "refused"
+  },
+  {
+    "case": "cross-run",
+    "observed": "refused"
+  },
+  {
+    "case": "duplicate",
+    "observed": "refused"
+  },
+  {
+    "case": "omit",
+    "observed": "refused"
+  },
+  {
+    "case": "offline-swap",
+    "observed": "refused"
+  },
+  {
+    "case": "digest-swap",
+    "observed": "refused"
+  },
+  {
+    "case": "browser-contradiction",
+    "observed": "refused"
+  },
+  {
+    "case": "jump-contradiction",
+    "observed": "refused"
+  },
+  {
+    "case": "fake-totals",
+    "observed": "refused"
+  },
+  {
+    "case": "fake-setting",
+    "observed": "refused"
+  },
+  {
+    "case": "wrong-target",
+    "observed": "refused"
+  },
+  {
+    "case": "wrong-bytes",
+    "observed": "refused"
+  },
+  {
+    "case": "non-boolean",
+    "observed": "refused"
+  },
+  {
+    "case": "failed-browser",
+    "observed": "negative result"
+  },
+  {
+    "case": "duplicate-stop-no-active-flag",
+    "observed": "one request"
+  },
+  {
+    "case": "active-flag",
+    "observed": "no request"
+  },
+  {
+    "case": "missing-evidence",
+    "observed": "abstained"
+  }
+]

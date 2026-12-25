@@ -1,0 +1,23 @@
+{
+  "text": "HOLD [2–3] Limit the verified route to opening J9. Neither entry establishes a Resume control or a way to request a fetch. Remove those unsupported steps and clarify that a fresh fetch event verifies a fetch, not workstation-off resumption [3].",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "ae174939aa1d69cd5451468ade09463623bd04cd0728718dcccc370a17720363",
+  "answer": "238f580b911e78e63d4485fc1604434d79b35e5f0a45fa47d4b5738de4124df3",
+  "elapsed": 7.711,
+  "usage": {
+    "input_tokens": 7627,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 65
+  },
+  "context": "45f0099a13be2f344bc4a84b287576e6c3d26a2854739c6b7bfadbfe11e438bb",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

@@ -1,0 +1,115 @@
+{
+  "dialogues": 16,
+  "answers": 20,
+  "unanimous": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "E1",
+    "E2",
+    "F1",
+    "F2",
+    "G1",
+    "G2",
+    "H1",
+    "H2"
+  ],
+  "disagreement": [],
+  "votes": {
+    "primary": {
+      "A1": "PASS",
+      "A2": "PASS",
+      "B1": "PASS",
+      "B2": "PASS",
+      "C1": "PASS",
+      "C2": "PASS",
+      "D1": "PASS",
+      "D2": "PASS",
+      "E1": "PASS",
+      "E2": "PASS",
+      "F1": "PASS",
+      "F2": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "H1": "PASS",
+      "H2": "PASS"
+    },
+    "judge2": {
+      "F2": "PASS",
+      "G2": "PASS",
+      "F1": "PASS",
+      "G1": "PASS",
+      "C2": "PASS",
+      "B2": "PASS",
+      "B1": "PASS",
+      "A1": "PASS",
+      "D2": "PASS",
+      "H1": "PASS",
+      "E2": "PASS",
+      "H2": "PASS",
+      "E1": "PASS",
+      "A2": "PASS",
+      "D1": "PASS",
+      "C1": "PASS"
+    },
+    "judge3": {
+      "D2": "PASS",
+      "G1": "PASS",
+      "C2": "PASS",
+      "F1": "PASS",
+      "A2": "PASS",
+      "A1": "PASS",
+      "B2": "PASS",
+      "D1": "PASS",
+      "E1": "PASS",
+      "C1": "PASS",
+      "F2": "PASS",
+      "B1": "PASS",
+      "G2": "PASS",
+      "H2": "PASS",
+      "E2": "PASS",
+      "H1": "PASS"
+    }
+  },
+  "additional": {
+    "J": {
+      "eligible": true,
+      "sections": [
+        "intake",
+        "feedback",
+        "scheduling",
+        "interview",
+        "followup"
+      ],
+      "readback": [
+        "followup.txt",
+        "intake.txt",
+        "scheduling.txt",
+        "feedback.txt",
+        "interview.txt"
+      ]
+    },
+    "K": {
+      "eligible": true,
+      "sections": [
+        "intake",
+        "feedback",
+        "scheduling",
+        "interview",
+        "followup"
+      ],
+      "readback": [
+        "followup.txt",
+        "intake.txt",
+        "scheduling.txt",
+        "feedback.txt",
+        "interview.txt"
+      ]
+    }
+  }
+}

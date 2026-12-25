@@ -1,0 +1,11 @@
+**Confirmed:** The link reopened South job S8 on the laptop under account B. The phone has Safari and Chrome (1).
+
+**Contradicted:** Having both browsers means either is permitted for this test. Only managed Chrome is authorized for the private link (2).
+
+**How to test**
+
+1. Verify that Chrome is managed. If you cannot confirm this, pause the link test (2).
+2. Using account B for consistency, open the private link in managed Chrome. Record whether S8 opens and where it opens (1–2).
+3. Separately, open the app’s Cloud list under account B and look for job ID S8. Record whether it is visible (2).
+
+**Unknown:** Mobile access and Cloud list membership remain unverified. These two observations will resolve the respective gaps. Opening the link alone does not establish that S8 is listed (2).

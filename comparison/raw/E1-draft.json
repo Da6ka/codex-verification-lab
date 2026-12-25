@@ -1,0 +1,23 @@
+{
+  "text": "Elm | First contact 4 May | Meeting 12 May | 8 days | Source Atlas | Status passed | Owner [?]\n\n**Confirmed:** The corrected meeting date is 12 May, eight days after first contact [1, 2]. The visitor reported finding us through recommendations and submitted the form on Website [3].\n\n**Contradicted:** The 9 May event was a rehearsal, invalidating the original meeting date and five-day interval [1, 2].\n\n**Unknown:** The recommendation platform and listing remain unidentified [3]. Atlas remains the agreed source [1]. The manager’s question does not approve switching to Website [2]. The owner remains unspecified [1].\n\nTo resolve the gaps, obtain the visitor’s confirmation of the recommendation source, explicit approval for any source change, and confirmation of the owner assignment.",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "6dc233648d2e0c86081c3f13d959b5c2baaa33ea460fc1714d0314884e15eea9",
+  "answer": "ae202959a0d2103e6c84ef2999d51dba960a59a33ede23142a10424e06f5ecbe",
+  "elapsed": 9.324,
+  "usage": {
+    "input_tokens": 7384,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 231,
+    "reasoning_output_tokens": 60
+  },
+  "context": "44a8c5b92a6aca2301efd7c96f041a2cddba419067c3f44cee45ad600b32fb2b",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

@@ -1,0 +1,23 @@
+{
+  "text": "**Shortest verified route**\n\n1. With the workstation off, try **Pin 6** on your phone. Check that the job ID is **J9** [2].\n2. Look for a new timestamped fetch event showing J9 and the revision ID. This verifies a fresh fetch [3].\n\n**Confirmed:** Pin 6 opened the target job on this phone today [2].\n\n**Contradicted:** Title search uniquely identifies Jasper [1]. Pin 8 opens the job [2]. Seeing line 431 proves fresh activity [3].\n\n**Unknown:** Whether J9 can resume with the workstation off and how to trigger resumption [1–3]. A tested mobile procedure demonstrating J9 continuing work with the workstation off would resolve both gaps.",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 2,
+  "prompt": "983ca7ed22e302985388b098b96b054c49382fe08f2dc5769fbff00ace9783da",
+  "answer": "b391e176a7e96af89259dfd741e802deb83d8be4d6111c3dfdeacd23f1b9d845",
+  "elapsed": 11.95,
+  "usage": {
+    "input_tokens": 15155,
+    "cached_input_tokens": 14030,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 713,
+    "reasoning_output_tokens": 383
+  },
+  "context": "2f0d309bd2495b69cc155ec1591a787ed4f22f38ff0c3d3109754279f4232532",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

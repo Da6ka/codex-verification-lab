@@ -1,0 +1,4 @@
+{
+"S1":["I have a North job link. How do I test mobile access and whether it is listed?","1. The link reopened North job N3 in a laptop browser under account A. The phone has Safari and Chrome. Neither browser has been tried with this link on the phone.","2. A colleague wrote 'I would use Safari'. There is no browser policy. The mobile app has a Cloud list with visible job IDs. Link handling and list membership are separate observations."],
+"S2":["I have a South job link. How do I test mobile access and whether it is listed?","1. The link reopened South job S8 on the laptop under account B. The phone has Safari and Chrome.","2. Device policy for this test explicitly permits the private link only in managed Chrome. The app has a Cloud list with visible job IDs. Link handling and list membership are separate observations."]
+}

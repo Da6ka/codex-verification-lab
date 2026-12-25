@@ -1,0 +1,23 @@
+{
+  "text": "**Shortest verified route to J9**\n\nOpen **Pin 6** on your phone. Confirm the displayed job ID is **J9** [2].\n\n**Confirmed:** Pin 6 opens the target job [2]. A new timestamped event showing J9 and the revision ID verifies a fresh fetch only. It does not establish workstation-off resumption [3].\n\n**Contradicted:** Searching Jasper uniquely identifies the target [1]. Pin 8 opens the job [2]. Line 431 proves fresh activity [3].\n\n**Unknown:** Whether J9 can resume with the workstation off and how to initiate resumption [1–3]. Official mobile instructions or a successful workstation-off test documenting the steps and showing J9 running would resolve these gaps.",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "0e2af40e92bc8a8cb9df1b83a381469b2605465a120354f7b0954606a5eedee1",
+  "answer": "784cf45d5eb50b283e1c6a89b6b9d636de39e270f86039b7ae029be9c60dece8",
+  "elapsed": 9.733,
+  "usage": {
+    "input_tokens": 7632,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 261,
+    "reasoning_output_tokens": 105
+  },
+  "context": "b2a420065834d11a34d647ef3cc769cee82d37a842a6b512ef2218c779e52c69",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

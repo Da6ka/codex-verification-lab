@@ -1,0 +1,335 @@
+{
+  "scope": {
+    "start": "2026-01-01T00:00:00Z",
+    "end": "2026-02-01T00:00:00Z",
+    "channels": [
+      "TG",
+      "LI"
+    ],
+    "vacancies": [
+      "BI",
+      "PM"
+    ],
+    "sources": {
+      "TG": "tg-index",
+      "LI": "li-index"
+    },
+    "method": "first-cold-per-person-v1"
+  },
+  "records": [
+    {
+      "id": "r1",
+      "person": "p1",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "conversation",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [
+        {
+          "event": "r1e0",
+          "direction": "out",
+          "at": "2026-01-09T12:00:00Z",
+          "origin": "original"
+        },
+        {
+          "event": "r1e1",
+          "direction": "in",
+          "at": "2026-01-10T12:00:00Z",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "person": "p1",
+      "vacancy": "BI",
+      "channel": "LI",
+      "kind": "conversation",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [
+        {
+          "event": "r2e0",
+          "direction": "out",
+          "at": "2026-01-03T12:00:00Z",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "person": "p2",
+      "vacancy": "PM",
+      "channel": "TG",
+      "kind": "conversation",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [
+        {
+          "event": "r3e0",
+          "direction": "out",
+          "at": "2026-01-07T12:00:00Z",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "person": "p3",
+      "vacancy": "PM",
+      "channel": "LI",
+      "kind": "conversation",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [
+        {
+          "event": "r4e0",
+          "direction": "in",
+          "at": "2026-01-08T12:00:00Z",
+          "origin": "original"
+        },
+        {
+          "event": "r4e1",
+          "direction": "out",
+          "at": "2026-01-09T12:00:00Z",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "person": "p2",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "conversation",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [
+        {
+          "event": "r5e0",
+          "direction": "in",
+          "at": "2026-01-01T12:00:00Z",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "id": "x0",
+      "person": "u0",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x1",
+      "person": "u1",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x2",
+      "person": "u2",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x3",
+      "person": "u3",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x4",
+      "person": "u4",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x5",
+      "person": "u5",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x6",
+      "person": "u6",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x7",
+      "person": "u7",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x8",
+      "person": "u8",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x9",
+      "person": "u9",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x10",
+      "person": "u10",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    },
+    {
+      "id": "x11",
+      "person": "u11",
+      "vacancy": "BI",
+      "channel": "TG",
+      "kind": "unrelated",
+      "history": "complete",
+      "exhausted": true,
+      "limit": null,
+      "possible_duplicate": false,
+      "events": [],
+      "basis": "outside-role"
+    }
+  ],
+  "exports": [
+    {
+      "vacancy": "BI",
+      "channel": "TG",
+      "source": "tg-index",
+      "status": "complete",
+      "ids": [
+        "r1",
+        "r5",
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11"
+      ]
+    },
+    {
+      "vacancy": "BI",
+      "channel": "LI",
+      "source": "li-index",
+      "status": "complete",
+      "ids": [
+        "r2"
+      ]
+    },
+    {
+      "vacancy": "PM",
+      "channel": "TG",
+      "source": "tg-index",
+      "status": "complete",
+      "ids": [
+        "r3"
+      ]
+    },
+    {
+      "vacancy": "PM",
+      "channel": "LI",
+      "source": "li-index",
+      "status": "complete",
+      "ids": [
+        "r4"
+      ]
+    }
+  ]
+}

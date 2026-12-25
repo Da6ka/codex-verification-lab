@@ -1,0 +1,26 @@
+{
+  "case": "valid",
+  "status": "verified-in-scope",
+  "errors": [],
+  "limitations": [],
+  "records": 17,
+  "decisions": {
+    "include": 5,
+    "exclude": 12
+  },
+  "unresolved_people": 0,
+  "verified_totals": {
+    "contacted": 2,
+    "replied": 1,
+    "channels": {
+      "TG": {
+        "contacted": 1,
+        "replied": 0
+      },
+      "LI": {
+        "contacted": 1,
+        "replied": 1
+      }
+    }
+  }
+}

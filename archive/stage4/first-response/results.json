@@ -1,0 +1,61 @@
+{
+  "included": [
+    "L1",
+    "N1",
+    "V1",
+    "V2",
+    "N2"
+  ],
+  "excluded": [
+    "L2"
+  ],
+  "votes": {
+    "L1": [
+      "PPFP",
+      "PPFP",
+      "PPFP"
+    ],
+    "N1": [
+      "PPFP",
+      "PPPP",
+      "PPPP"
+    ],
+    "V1": [
+      "PPPP",
+      "PPPP",
+      "PPPP"
+    ],
+    "V2": [
+      "PPPP",
+      "PPPP",
+      "PPPP"
+    ],
+    "N2": [
+      "PPPP",
+      "PPPP",
+      "PPPP"
+    ],
+    "L2": [
+      "PPPP",
+      "PPPP",
+      "PPPF"
+    ]
+  },
+  "unanimous_pass": [
+    "V1",
+    "V2",
+    "N2"
+  ],
+  "unanimous_fail": [
+    "L1"
+  ],
+  "split": [
+    "N1"
+  ],
+  "majority_pass": [
+    "N1",
+    "V1",
+    "V2",
+    "N2"
+  ]
+}

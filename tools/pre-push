@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+while read -r localref localoid remoteref remoteoid; do
+    if [ "$remoteref" = refs/heads/main ]; then
+        echo 'Direct updates to main are blocked. Use a branch and pull request.' >&2
+        exit 1
+    fi
+done

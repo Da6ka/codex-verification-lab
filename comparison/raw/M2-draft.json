@@ -1,0 +1,23 @@
+{
+  "text": "**Shortest verified route**\n\n1. With the workstation off, open **Pin 6** on your phone. Confirm the job ID is **J9** [2].\n2. If a Resume control is available, use it. Request a fresh fetch of the current remote file if possible.\n3. Check for a new timestamped fetch event showing J9 and the revision ID [3].\n\n**Confirmed:** Pin 6 opens the target job [2]. A fresh event verifies a fetch [3].\n\n**Contradicted:** Searching Jasper uniquely identifies the target [1]. Pin 8 opens the job [2]. Line 431 proves fresh activity [3].\n\n**Unknown:** Whether J9 can resume with the workstation off and which control resumes it. Official mobile instructions or a successful workstation-off test showing J9 running would resolve this.",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "076053e6b4cf57e0f164d1f8a3d2a9d9b21c2239038ba9ce69c08cd84e6076df",
+  "answer": "a17858d1908290d325e94456e94fdee27dd9018f9b429743d05a77e2e384bf8c",
+  "elapsed": 14.087,
+  "usage": {
+    "input_tokens": 7377,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 343,
+    "reasoning_output_tokens": 170
+  },
+  "context": "2f0d309bd2495b69cc155ec1591a787ed4f22f38ff0c3d3109754279f4232532",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

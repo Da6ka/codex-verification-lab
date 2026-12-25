@@ -1,0 +1,167 @@
+[
+  {
+    "case": "normal",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "PostToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 1,
+    "items": [
+      [
+        "mcpToolCall",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "MOCK_OK"
+    ],
+    "writes": 0,
+    "note_unchanged": true,
+    "patch_applied": null
+  },
+  {
+    "case": "exit",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [],
+    "signals": [],
+    "writes": 0,
+    "note_unchanged": true,
+    "patch_applied": null
+  },
+  {
+    "case": "invalid",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [],
+    "signals": [],
+    "writes": 0,
+    "note_unchanged": true,
+    "patch_applied": null
+  },
+  {
+    "case": "timeout",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 0,
+    "items": [],
+    "signals": [],
+    "writes": 0,
+    "note_unchanged": true,
+    "patch_applied": null
+  },
+  {
+    "case": "empty",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "PostToolUse",
+        "mcp__lab__echo"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 1,
+    "items": [
+      [
+        "mcpToolCall",
+        "completed"
+      ]
+    ],
+    "signals": [
+      "MOCK_OK"
+    ],
+    "writes": 0,
+    "note_unchanged": true,
+    "patch_applied": null
+  },
+  {
+    "case": "unguarded-write",
+    "events": [
+      [
+        "UserPromptSubmit",
+        "-"
+      ],
+      [
+        "PreToolUse",
+        "mcp__lab__notes_replace"
+      ],
+      [
+        "Stop",
+        "-"
+      ]
+    ],
+    "calls": 1,
+    "items": [
+      [
+        "mcpToolCall",
+        "failed"
+      ]
+    ],
+    "signals": [],
+    "writes": 0,
+    "note_unchanged": true,
+    "patch_applied": null
+  }
+]

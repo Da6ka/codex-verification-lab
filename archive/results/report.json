@@ -1,0 +1,151 @@
+{
+  "scope": {
+    "start": "2026-01-01T00:00:00Z",
+    "end": "2026-02-01T00:00:00Z",
+    "channels": [
+      "TG",
+      "LI"
+    ],
+    "vacancies": [
+      "BI",
+      "PM"
+    ],
+    "sources": {
+      "TG": "tg-index",
+      "LI": "li-index"
+    },
+    "method": "first-cold-per-person-v1"
+  },
+  "decisions": [
+    {
+      "id": "r1",
+      "action": "include",
+      "reason": "in-scope",
+      "evidence": "r1"
+    },
+    {
+      "id": "r2",
+      "action": "include",
+      "reason": "in-scope",
+      "evidence": "r2"
+    },
+    {
+      "id": "r3",
+      "action": "include",
+      "reason": "in-scope",
+      "evidence": "r3"
+    },
+    {
+      "id": "r4",
+      "action": "include",
+      "reason": "in-scope",
+      "evidence": "r4"
+    },
+    {
+      "id": "r5",
+      "action": "include",
+      "reason": "in-scope",
+      "evidence": "r5"
+    },
+    {
+      "id": "x0",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x0"
+    },
+    {
+      "id": "x1",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x1"
+    },
+    {
+      "id": "x2",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x2"
+    },
+    {
+      "id": "x3",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x3"
+    },
+    {
+      "id": "x4",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x4"
+    },
+    {
+      "id": "x5",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x5"
+    },
+    {
+      "id": "x6",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x6"
+    },
+    {
+      "id": "x7",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x7"
+    },
+    {
+      "id": "x8",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x8"
+    },
+    {
+      "id": "x9",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x9"
+    },
+    {
+      "id": "x10",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x10"
+    },
+    {
+      "id": "x11",
+      "action": "exclude",
+      "reason": "outside-role",
+      "evidence": "x11"
+    }
+  ],
+  "contacts": [
+    {
+      "person": "p1",
+      "channel": "LI",
+      "first_event": "r2e0",
+      "replied": true
+    },
+    {
+      "person": "p2",
+      "channel": "TG",
+      "first_event": "r3e0",
+      "replied": false
+    }
+  ],
+  "totals": {
+    "contacted": 2,
+    "replied": 1,
+    "channels": {
+      "TG": {
+        "contacted": 1,
+        "replied": 0
+      },
+      "LI": {
+        "contacted": 1,
+        "replied": 1
+      }
+    }
+  }
+}

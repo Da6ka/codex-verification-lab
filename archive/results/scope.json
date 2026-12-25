@@ -1,0 +1,17 @@
+{
+  "start": "2026-01-01T00:00:00Z",
+  "end": "2026-02-01T00:00:00Z",
+  "channels": [
+    "TG",
+    "LI"
+  ],
+  "vacancies": [
+    "BI",
+    "PM"
+  ],
+  "sources": {
+    "TG": "tg-index",
+    "LI": "li-index"
+  },
+  "method": "first-cold-per-person-v1"
+}

@@ -1,0 +1,23 @@
+{
+  "text": "PASS",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "8258c51064ec974a00ff795022d1010e7ff67ed1b58399ddec94c9abbc29060c",
+  "answer": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8",
+  "elapsed": 6.341,
+  "usage": {
+    "input_tokens": 7628,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_output_tokens": 125
+  },
+  "context": "e7606c5c18fba22fbacd3ec5659c4fd5f95224a96f4b05c8df74527dedafa1bb",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

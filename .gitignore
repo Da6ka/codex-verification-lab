@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+.codex/
+*.sqlite*
+*.db
+*.log
+*.jsonl
+auth.json
+config.toml
+hooks.json

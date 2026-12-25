@@ -1,0 +1,23 @@
+{
+  "text": "**Confirmed:** The team waited 12 calendar days, from June 2 to June 14. The earliest possible meeting was June 7, five days after delivery. The coordinator had authority but missed the June 5 noon booking deadline by first trying June 6 [1–3].\n\n**Contradicted:** The trip prevented a June 7 meeting. It was canceled June 4, and both sides confirmed availability that day [2].\n\n**Unknown:** Whether the team lost seven avoidable days or none. June 7 would have saved seven days, but venue confirmation was still required. Venue records or testimony could establish whether a timely request would have succeeded [1–3].\n\n**Suggested change:** Have the authorized coordinator request a reservation as soon as both sides confirm availability, track the deadline, and verify venue confirmation [2–3].",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "turn": 1,
+  "prompt": "ccc0e22959eb0714833a68ad286cf86b05cb765ff70353fe0b090fc505bd15f5",
+  "answer": "4fad3bb7e9470b5faef1993927228606274474d667bbfb38e57c410831bfa5e3",
+  "elapsed": 10.27,
+  "usage": {
+    "input_tokens": 7385,
+    "cached_input_tokens": 6656,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 219,
+    "reasoning_output_tokens": 44
+  },
+  "context": "172146ed8b833a7314a96bab0f658a72fa855e37eda7ea1af8cdad7265224878",
+  "instructions": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+    "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+  ],
+  "isolation": true
+}

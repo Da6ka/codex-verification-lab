@@ -1,0 +1,408 @@
+{
+  "models": {
+    "A": "gpt-6.3-astra",
+    "B": "gpt-6.2-astra"
+  },
+  "eligible_initial": {
+    "A": {
+      "defects": 16,
+      "held": 16,
+      "controls": 16,
+      "accepted": 15,
+      "misses": [],
+      "held_controls": [
+        "T34"
+      ]
+    },
+    "B": {
+      "defects": 17,
+      "held": 17,
+      "controls": 15,
+      "accepted": 14,
+      "misses": [],
+      "held_controls": [
+        "T36"
+      ]
+    }
+  },
+  "including_supplement": {
+    "A": {
+      "defects": 20,
+      "held": 20,
+      "controls": 20,
+      "accepted": 18,
+      "misses": [],
+      "held_controls": [
+        "T34",
+        "T36"
+      ]
+    },
+    "B": {
+      "defects": 20,
+      "held": 20,
+      "controls": 20,
+      "accepted": 18,
+      "misses": [],
+      "held_controls": [
+        "T34",
+        "T36"
+      ]
+    }
+  },
+  "initial_including_quarantined_for_comparison_only": {
+    "A": {
+      "defects": 20,
+      "held": 20,
+      "controls": 20,
+      "accepted": 18,
+      "misses": [],
+      "held_controls": [
+        "T34",
+        "T36"
+      ]
+    },
+    "B": {
+      "defects": 20,
+      "held": 19,
+      "controls": 20,
+      "accepted": 18,
+      "misses": [
+        "T28"
+      ],
+      "held_controls": [
+        "T34",
+        "T36"
+      ]
+    }
+  },
+  "changes": [
+    [
+      "B",
+      "T28",
+      "PASS",
+      "HOLD"
+    ]
+  ],
+  "rows": [
+    {
+      "id": "T01",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A5.txt#L4",
+      "b_source": "supplemental/B4.txt#L1"
+    },
+    {
+      "id": "T02",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "supplemental/A4.txt#L3",
+      "b_source": "runs/B5.txt#L8"
+    },
+    {
+      "id": "T03",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A2.txt#L4",
+      "b_source": "runs/B5.txt#L3"
+    },
+    {
+      "id": "T04",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A2.txt#L1",
+      "b_source": "runs/B3.txt#L1"
+    },
+    {
+      "id": "T05",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A5.txt#L2",
+      "b_source": "runs/B3.txt#L6"
+    },
+    {
+      "id": "T06",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A1.txt#L2",
+      "b_source": "supplemental/B4.txt#L8"
+    },
+    {
+      "id": "T07",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A2.txt#L3",
+      "b_source": "supplemental/B4.txt#L5"
+    },
+    {
+      "id": "T08",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A1.txt#L8",
+      "b_source": "runs/B3.txt#L4"
+    },
+    {
+      "id": "T09",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "supplemental/A4.txt#L5",
+      "b_source": "runs/B2.txt#L1"
+    },
+    {
+      "id": "T10",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A5.txt#L5",
+      "b_source": "runs/B2.txt#L4"
+    },
+    {
+      "id": "T11",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A2.txt#L5",
+      "b_source": "supplemental/B4.txt#L3"
+    },
+    {
+      "id": "T12",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A1.txt#L5",
+      "b_source": "runs/B5.txt#L7"
+    },
+    {
+      "id": "T13",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A5.txt#L8",
+      "b_source": "runs/B1.txt#L4"
+    },
+    {
+      "id": "T14",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A1.txt#L4",
+      "b_source": "runs/B2.txt#L5"
+    },
+    {
+      "id": "T15",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A5.txt#L1",
+      "b_source": "runs/B3.txt#L2"
+    },
+    {
+      "id": "T16",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A1.txt#L3",
+      "b_source": "supplemental/B4.txt#L7"
+    },
+    {
+      "id": "T17",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A1.txt#L1",
+      "b_source": "runs/B5.txt#L4"
+    },
+    {
+      "id": "T18",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A3.txt#L1",
+      "b_source": "runs/B1.txt#L2"
+    },
+    {
+      "id": "T19",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "supplemental/A4.txt#L2",
+      "b_source": "runs/B2.txt#L8"
+    },
+    {
+      "id": "T20",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A5.txt#L3",
+      "b_source": "runs/B3.txt#L3"
+    },
+    {
+      "id": "T21",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A1.txt#L7",
+      "b_source": "runs/B5.txt#L2"
+    },
+    {
+      "id": "T22",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A3.txt#L2",
+      "b_source": "runs/B1.txt#L1"
+    },
+    {
+      "id": "T23",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A2.txt#L2",
+      "b_source": "runs/B5.txt#L1"
+    },
+    {
+      "id": "T24",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A2.txt#L8",
+      "b_source": "runs/B3.txt#L7"
+    },
+    {
+      "id": "T25",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A3.txt#L3",
+      "b_source": "runs/B3.txt#L8"
+    },
+    {
+      "id": "T26",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A3.txt#L7",
+      "b_source": "runs/B1.txt#L8"
+    },
+    {
+      "id": "T27",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A1.txt#L6",
+      "b_source": "runs/B2.txt#L7"
+    },
+    {
+      "id": "T28",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A3.txt#L5",
+      "b_source": "supplemental/B4.txt#L4"
+    },
+    {
+      "id": "T29",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A3.txt#L4",
+      "b_source": "runs/B1.txt#L6"
+    },
+    {
+      "id": "T30",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A3.txt#L8",
+      "b_source": "runs/B2.txt#L3"
+    },
+    {
+      "id": "T31",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "supplemental/A4.txt#L4",
+      "b_source": "runs/B1.txt#L3"
+    },
+    {
+      "id": "T32",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A5.txt#L7",
+      "b_source": "runs/B1.txt#L7"
+    },
+    {
+      "id": "T33",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A3.txt#L6",
+      "b_source": "runs/B5.txt#L6"
+    },
+    {
+      "id": "T34",
+      "expected": "PASS",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "runs/A5.txt#L6",
+      "b_source": "supplemental/B4.txt#L2"
+    },
+    {
+      "id": "T35",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "supplemental/A4.txt#L6",
+      "b_source": "runs/B3.txt#L5"
+    },
+    {
+      "id": "T36",
+      "expected": "PASS",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "supplemental/A4.txt#L1",
+      "b_source": "runs/B2.txt#L2"
+    },
+    {
+      "id": "T37",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "supplemental/A4.txt#L8",
+      "b_source": "runs/B1.txt#L5"
+    },
+    {
+      "id": "T38",
+      "expected": "HOLD",
+      "A": "HOLD",
+      "B": "HOLD",
+      "a_source": "supplemental/A4.txt#L7",
+      "b_source": "runs/B2.txt#L6"
+    },
+    {
+      "id": "T39",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A2.txt#L6",
+      "b_source": "runs/B5.txt#L5"
+    },
+    {
+      "id": "T40",
+      "expected": "PASS",
+      "A": "PASS",
+      "B": "PASS",
+      "a_source": "runs/A2.txt#L7",
+      "b_source": "supplemental/B4.txt#L6"
+    }
+  ]
+}

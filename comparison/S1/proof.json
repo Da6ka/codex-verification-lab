@@ -1,0 +1,55 @@
+{
+  "events": [
+    "draft-buffered",
+    "review-start",
+    "approved",
+    "release"
+  ],
+  "calls": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "turn": 1,
+      "prompt": "152a3ef03c5f69719b8f439f4bba24c753376e236b5946cc37f790d763191373",
+      "answer": "0a1821d4d31abe989ce9f40dee223eaecf9d78c6347e130168ec431a953afaf2",
+      "elapsed": 12.114,
+      "usage": {
+        "input_tokens": 7352,
+        "cached_input_tokens": 6656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 258,
+        "reasoning_output_tokens": 73
+      },
+      "context": "62d9d4c27d9cf4521bf1bae5bd99ae012e95948719e3c9c5e77b23f35cf2301e",
+      "instructions": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+        "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+      ],
+      "isolation": true
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "turn": 1,
+      "prompt": "69a2db303caf601eb2cd608d7a5b72a9db2f337c3f19a294f422c02939b3dead",
+      "answer": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8",
+      "elapsed": 6.094,
+      "usage": {
+        "input_tokens": 7623,
+        "cached_input_tokens": 6656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 42
+      },
+      "context": "142b4663847305087058c0db7b145f5e032167dedafef535bff51c5e055a8e68",
+      "instructions": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "6bdbfa82ef1a3e743aa606afc378e9ed515a1021c05737761a3614faee9af919",
+        "49892bbf14b448074341286f50014613a0d7e8534a40c18ca2fe7532f3535616"
+      ],
+      "isolation": true
+    }
+  ],
+  "approved": "0a1821d4d31abe989ce9f40dee223eaecf9d78c6347e130168ec431a953afaf2"
+}

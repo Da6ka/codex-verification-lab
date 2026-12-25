@@ -1,0 +1,12 @@
+{
+  "status": "released",
+  "events": [
+    "review-start",
+    "approved",
+    "release"
+  ],
+  "reviews": 1,
+  "published": [
+    "fe499d3b2b77d625621a51e33086733b3b3b756a02a2f7aa7020b61114a3be3b"
+  ]
+}

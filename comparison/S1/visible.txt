@@ -1,0 +1,12 @@
+**Confirmed:** The link reopened North job N3 on a laptop under account A. The phone has Safari and Chrome, and the mobile app’s Cloud list displays job IDs [1, 2].
+
+**Contradicted:** Safari is mandatory by policy. It was merely a colleague’s recommendation. Neither phone browser has been tested with the link [1, 2].
+
+**Unknown:** Whether the link works on mobile and whether N3 appears in the Cloud list [1, 2].
+
+**How to test**
+
+1. Using account A on the phone, open the link separately in Safari and Chrome. Record whether each opens N3, redirects to the app, or produces an error [1].
+2. Open the mobile app under account A and check the Cloud list for job ID N3 [2].
+
+Record both results independently. Successful link access does not establish Cloud list membership [2].

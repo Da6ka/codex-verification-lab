@@ -1,0 +1,15 @@
+{
+  "case": "capped",
+  "status": "partial",
+  "errors": [],
+  "limitations": [
+    "limited-history/r3"
+  ],
+  "records": 17,
+  "decisions": {
+    "include": 5,
+    "exclude": 12
+  },
+  "unresolved_people": 1,
+  "verified_totals": null
+}
