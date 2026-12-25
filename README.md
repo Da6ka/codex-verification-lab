@@ -1,21 +1,33 @@
 # Codex verification lab
 
-Private research snapshot. Start with the [three-way comparison](comparison/README.md). No hooks are installed by checking out this snapshot. No live report, personal profile, message history, signed link, or candidate record is included.
+Use this lab to decide which checks to add to your Codex workflow. You can see what a second model review catches and how a local check can hold a draft or block a write you didn't approve. The experiments have saved results and tests you can run offline.
 
-## Decision
+## Where to start
 
-Do not install an always-on reviewer on these results. The review step was enforceable at the output of one controlled CLI command. It did not raise the count of correct deliveries and it approved an unnecessary user action. The existing app-server Stop hook ran after the text event in all ten scripted trials.
+- **Compare review approaches.** The first draft and the self-check each delivered passing answers on 8 of 10 synthetic tasks. Independent review also delivered 8 passes. It withheld one answer and let one failing answer through. The report includes the drafts and records time and token use for each approach. [Three-way comparison](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/comparison/README.md)
+- **Hold a draft until review finishes.** The tested CLI wrapper released text only after approval. In 10 separate scripted runs, the app server emitted a text event before the `Stop` hook. Those runs didn't check what was visible in Codex Desktop. [Wrapper tests and hook timing](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/comparison/README.md#can-review-be-mandatory)
+- **Check what "verified" covers.** Eight files matched their sources byte for byte, and only one HTML page was tested in an offline browser. The evidence tests show how to record those checks separately. [File and browser evidence](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/archive/stage3/README.md)
+- **Keep a write within its approval.** The local tests cover changed destinations and repeated calls. In one test, a mock adapter stopped a write after the hook let it through with an empty response. [Approval tests](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/archive/README.md#tools-and-approval-checks)
+- **Keep a late save from replacing a newer version.** In the simulation, both writers passed their own readbacks, yet the delayed write made an older version current. The local tests cover version checks and recovery from interrupted saves. [Checkpoint simulation](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/archive/checkpoint-race/README.md)
 
-## What is here
+## Run the offline checks
 
-* [Comparison](comparison/README.md). Paired synthetic requests, held and delivered drafts, scoring decisions, isolated CLI runner, output gate and failure tests.
-* [Earlier experiments](archive/README.md). Exact proposal checks, evidence coverage, concurrency, and prior reviewer results. The archive separates historical measurements from the English adaptation of the synthetic harness.
-* [Changes](CHANGELOG.md). Scope and known limitations.
-
-Run the offline checks on a Mac with Python 3.9 or later from the repository root.
+On macOS, use Git and Python 3.9 or later.
 
 ```sh
+git clone https://github.com/Da6ka/codex-verification-lab.git
+cd codex-verification-lab
 sh tools/verify.sh
 ```
 
-The checks do not start a live model or connect to a service. See the comparison guide for separate, opt-in live tests. Keep all fixture and gate tests out of real profiles. The local pre-push guard is included at tools/pre-push for future checkouts. Verify the effective executable hook before any push. The guard blocks every update of refs/heads/main. Use a separate branch.
+The final line should read `Offline checks passed`. The script checks saved results and runs local tests on fixtures without a Codex account or model calls.
+
+## Browse the archive
+
+The incident index includes follow-up findings and open questions. [Incident notes](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/handovers/2026-12-25/README.md)
+
+The archive includes the earlier experiments and explains which results you can reproduce from the files here. [Research archive](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/archive/README.md)
+
+[Changelog](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/CHANGELOG.md)
+
+For changes to this repository, work on a feature branch. Install the guard in your checkout and verify that Git can run it before you push. It blocks updates to `refs/heads/main`. [Pre-push guard](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/tools/pre-push)
