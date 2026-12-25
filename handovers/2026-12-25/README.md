@@ -1,0 +1,34 @@
+# Error handovers | 2026-12-25
+
+This folder groups the incidents reported to the verification lab on December 25, including earlier events reviewed that day. These English handovers consolidate repeated versions of the same account. They preserve corrections and open questions. They exclude original messages, personal records, confidential metrics, local paths, private URLs, account identifiers and configuration values.
+
+## Reading guide
+
+Each entry records the scope of the evidence. A reported incident, a later correction and a simulated failure are different kinds of evidence. The last entry is a related risk study, not a confirmed production incident.
+
+| Topic | What to look for |
+| --- | --- |
+| [Six errors in one work session](01-session-errors.md) | Original six findings and unresolved claims |
+| [Outreach selection and attribution](02-outreach-selection.md) | Unsupported exclusions and truncated histories |
+| [Independent outreach reconciliation](03-outreach-reconciliation.md) | Missed refusal and limits of reconstruction |
+| [Seven errors in the instruction review](04-instruction-review.md) | Seven findings and downstream compatibility |
+| [Choosing a system for cross-device continuity](05-cloud-design.md) | System boundaries and unnecessary components |
+| [Access, identity and manual steps in Cloud](06-cloud-access.md) | Link delivery, access and record counts |
+| [Elapsed time, attribution and missing follow-up](07-recruiting-audit.md) | Causal claims and omitted results |
+| [Mobile navigation and a successful continuation](08-mobile-navigation.md) | Browser choice, native list and restart evidence |
+| [Initial environment setup and revision mismatch](09-cloud-setup.md) | Installer incompatibility and acceptance criteria |
+| [The original goal and the shortest working path](10-cloud-origin.md) | Correct sequence and fresh-chat memory check |
+| [Corrected draft, publication and unsupported UI advice](11-cloud-publication.md) | Corrected draft and open publication question |
+| [Review isolation and scoring errors](12-review-isolation.md) | Withdrawn blindness claim and evaluation limits |
+| [When the investigation repeated the errors](13-investigation-scope.md) | Scope drift and unsupported promises |
+| [Checkpoint rollback and interrupted saves](14-checkpoint-recovery.md) | Related synthetic risk, separate from incidents |
+
+## Source groups
+
+- 01-03 combine the original six-error investigation, its selection addendum and the two outreach follow-ups.
+- 04-06 preserve the instruction review and both cross-device design handovers from the side sessions.
+- 07-11 cover the recruiting audit, mobile navigation, original setup, origin retrospective and corrected setup. The corrected draft supersedes the earlier draft status. The publication question is still open in the evidence available here.
+- 12-13 record errors made during verification and synthesis, including the later correction to the original review description.
+- 14 separates related checkpoint simulations and recovery decisions from incident reports.
+
+See the [earlier lab evidence](../../archive/README.md) and [paired comparison](../../comparison/README.md) for the shareable fixtures and results. The archive is a dated record, not an instruction to run a test, update a working environment or contact anyone.
