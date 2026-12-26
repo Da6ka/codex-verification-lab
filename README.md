@@ -22,6 +22,25 @@ sh tools/verify.sh
 
 The final line should read `Offline checks passed`. The script checks saved results and runs local tests on fixtures without a Codex account or model calls.
 
+### Read the rationale from a completed Guardian review
+
+Given a saved stream of Codex app-server notifications in `events.jsonl`, print one JSON object per completed review. The `reviewId` identifies the decision. A `null` rationale means the event supplied no explanation.
+
+```sh
+jq -c '
+  select(.method == "item/autoApprovalReview/completed")
+  | .params
+  | {reviewId, status: .review.status, rationale: .review.rationale}
+' events.jsonl
+```
+
+Example output from synthetic events:
+
+```jsonl
+{"reviewId":"example-1","status":"approved","rationale":"Example rationale."}
+{"reviewId":"example-2","status":"approved","rationale":null}
+```
+
 ## Browse the archive
 
 The incident index includes follow-up findings and open questions. [Incident notes](https://github.com/Da6ka/codex-verification-lab/blob/lab-snapshot/handovers/2026-12-25/README.md)
