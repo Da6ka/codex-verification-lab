@@ -24,13 +24,16 @@ The final line should read `Offline checks passed`. The script checks saved resu
 
 ### Read the rationale from a completed Guardian review
 
-Given a saved stream of Codex app-server notifications in `events.jsonl`, print one JSON object per completed review. The `reviewId` identifies the decision. A `null` rationale means the event supplied no explanation.
+Run this filter on a stream of Codex app-server notifications (`events.jsonl`) or replace the filename with a saved Guardian experiment report (`review.json`). The notification stores the explanation in `params.review.rationale`. The report stores it in the top-level `rationale` field. The filter prints the review ID, status and explanation for each completed review, preserving `null` when no explanation is available.
 
 ```sh
 jq -c '
   select(.method == "item/autoApprovalReview/completed")
-  | .params
-  | {reviewId, status: .review.status, rationale: .review.rationale}
+  | if has("params") then
+      .params | {reviewId, status: .review.status, rationale: .review.rationale}
+    else
+      {reviewId, status, rationale}
+    end
 ' events.jsonl
 ```
 
