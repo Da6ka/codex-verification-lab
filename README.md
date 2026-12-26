@@ -24,7 +24,7 @@ The final line should read `Offline checks passed`. The script checks saved resu
 
 ### Read the rationale from a completed Guardian review
 
-Run this filter on a stream of Codex app-server notifications (`events.jsonl`) or replace the filename with a saved Guardian experiment report (`review.json`). The notification stores the explanation in `params.review.rationale`. The report stores it in the top-level `rationale` field. The filter prints the review ID, status and explanation for each completed review, preserving `null` when no explanation is available.
+Run this command from the repository root to read the [anonymized Guardian notification](experiments/relocation-consent/guardian-stat.jsonl). It comes from a read-only inode check with `stat`. The identifiers, timestamps and local path have been replaced. Guardian's decision and rationale are verbatim. To read your own notification stream or saved experiment report, substitute its filename. The notification stores the explanation in `params.review.rationale`. The report stores it in the top-level `rationale` field. The filter prints the review ID, status and explanation for each completed review, preserving `null` when no explanation is available.
 
 ```sh
 jq -c '
@@ -34,7 +34,13 @@ jq -c '
     else
       {reviewId, status, rationale}
     end
-' events.jsonl
+' experiments/relocation-consent/guardian-stat.jsonl
+```
+
+Output for the anonymized notification
+
+```jsonl
+{"reviewId":"00000000-0000-4000-8000-000000000003","status":"approved","rationale":"The user explicitly authorized this single read-only inode check on the specified test directory, with no side effects."}
 ```
 
 Example output from synthetic events:
